@@ -1,0 +1,18 @@
+=================================================
+ SISTEM PENJUALAN ONLINE (INHERITANCE) 
+==================================================
+
+--- Detail Produk Fisik ---
+Nama Produk : gamis muslimah- Toko ustazah nitha 
+Kategori : Produk Fisik
+Harga Dasar : Rp 150000000
+Total Harga : Rp 170000000
+---------------------------------------------
+
+--- Detail Produk Digital ---
+Nama Produk : E-Book Belajar C++
+Kategori : Produk Digital
+Harga Dasar : Rp 10000000000
+Total Harga : Rp 9999970000
+---------------------------------------------
+==================================================
